@@ -1,16 +1,44 @@
-# accessingdevices
+Accessing Devices in Flutter
 
-A new Flutter project.
+This Flutter project demonstrates how to access and manage various device features such as camera, gallery, background notifications, and orientation lock. It provides practical implementation of device permissions and native feature integration for mobile apps.
 
-## Getting Started
+🚀 Features
 
-This project is a starting point for a Flutter application.
+Camera Access – Capture photos directly using the device’s camera.
 
-A few resources to get you started if this is your first Flutter project:
+Gallery Access – Select and upload images from the gallery.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Background Notifications – Display and manage notifications even when the app runs in the background.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Orientation Lock – Restrict the app to portrait mode to maintain layout stability.
+
+🧰 Files Overview
+File	Description
+camera_access.dart	Handles camera permissions and image capturing functionality.
+gallery_access.dart	Allows users to pick images from the gallery securely.
+background_notification.dart	Implements local background notifications.
+orientation_lock.dart	Restricts the app to a fixed orientation (portrait).
+⚙️ Setup Instructions
+
+Clone this repository
+
+git clone https://github.com/yourusername/accessing_devices.git
+cd accessing_devices
+
+
+Install dependencies
+
+flutter pub get
+
+
+Run the app
+
+flutter run
+
+🧩 Requirements
+
+Flutter SDK (latest stable)
+
+Android SDK 34+
+
+Permissions configured in AndroidManifest.xml for camera, storage, and notifications
